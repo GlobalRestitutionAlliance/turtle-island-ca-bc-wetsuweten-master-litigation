@@ -1,0 +1,21 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: WET-VEC-0001
+    title: "Absence of any treaty cession in the Wet'suwet'en territory (verify title framework)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: WET-VEC-0002
+    title: "Canada's 2021 UNDRIP Act (Bill C-15) and FPIC claims (verify application)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
