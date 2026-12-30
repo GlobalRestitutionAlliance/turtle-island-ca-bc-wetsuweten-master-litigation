@@ -12,3 +12,6 @@
   user-reported 2026 developments `USER_REPORTED_PENDING_VERIFICATION`.
 - **Next:** Phase D (.antigravity depth), Phase F (evidence harvest), Phase G (citation
   population, review-gated), Phase H (counsel review), Phase I (filing packages + CI).
+
+## 2026-12-30 — Retroactive Vein & Strata Engine (`v1.0.0`)
+- Wired ordered vein (`Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)` → `1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)`, **9** anchors), **8** stratum crosswalks, **3** economic interlock chains, **15** total vectors, **25** actors, **31** bidirectional edges, interactive Vein/Strata/Actor web. Local only (`0` remotes, NOT pushed).

@@ -1,0 +1,3 @@
+vector_id,vein_node,year_start,year_end,vector_name,category,significance,status,actors_count,follow_the_money,linked_vectors
+WET-VEC-0001,True,1871,2026,Absence of any treaty cession in the Wet'suwet'en territory (verify title framework),Unceded Title Anchor,CRITICAL,PENDING_PRIMARY_SOURCE,1,"Zero purchase/cession payment ever made for timber, rail, mining, or pipeline corridors across Yin'tah.",WET-0001;WET-0008;WET-0010;WET-0011;WET-0012
+WET-0011,True,1984,1997,Delgamuukw v. British Columbia ([1997] 3 S.C.R. 1010) — Unfinished Title Mandate,Landmark SCC Precedent,CRITICAL,PENDING_PRIMARY_SOURCE,1,Crown capitalized on 'new trial required' procedural outcome to issue forestry/pipeline permits without title resolution.,WET-0007;WET-0010;WET-VEC-0001;WET-VEC-0002

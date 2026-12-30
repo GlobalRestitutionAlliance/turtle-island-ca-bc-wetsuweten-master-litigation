@@ -1,0 +1,14 @@
+campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+offending_nation: Canada (Crown in Right of Canada) & Crown in Right of British Columbia
+offending_iso2: CA
+victim_polity: Wet'suwet'en Nation (5 Clans, 13 Houses, Hereditary Chiefs / Yin'tah)
+modern_anchor: Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals
+  (2026)
+origin_anchor: 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+total_vectors: 15
+vein_nodes: 9
+total_strata: 8
+total_actors: 25
+total_edges: 31
+status: PHASE_D_E_LOCAL_ONLY_NOT_ON_GITHUB
+engine: 1.0.0

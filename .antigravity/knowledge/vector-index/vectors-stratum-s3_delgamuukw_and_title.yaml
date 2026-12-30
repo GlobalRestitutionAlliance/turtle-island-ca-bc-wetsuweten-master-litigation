@@ -1,0 +1,111 @@
+vector_index:
+  campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S3_DELGAMUUKW_AND_TITLE
+  total_vectors: 2
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: WET-0011
+    vector_name: Delgamuukw v. British Columbia ([1997] 3 S.C.R. 1010) — Unfinished Title Mandate
+    historical_date: 1984-1997
+    year_start: 1984
+    year_end: 1997
+    era: S3_DELGAMUUKW_AND_TITLE
+    category: Landmark SCC Precedent
+    significance: CRITICAL
+    stratum: S3_DELGAMUUKW_AND_TITLE
+    sector: CA_Strata
+    description: After 374 trial days, SCC recognized Wet'suwet'en kungax oral history and defined Aboriginal title
+      as exclusive communal land right, yet ordered a retrial that never occurred — leaving BC & Canada exploiting
+      unextinguished lands for nearly 30 more years.
+    actors_and_roles:
+    - name: Wet'suwet'en & Gitxsan Hereditary Chiefs
+      category: FIRST_NATION
+      role: SCC appellants
+      interest: Judicial declaration of title
+    follow_the_money: Crown capitalized on 'new trial required' procedural outcome to issue forestry/pipeline permits
+      without title resolution.
+    motive_and_quid_pro_quo: Delay final title declaration indefinitely.
+    beneficiaries_and_losers:
+      winners:
+      - BC timber, mining & pipeline licensees
+      losers:
+      - Wet'suwet'en & Gitxsan Houses
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - WET-0007
+    - WET-0010
+    - WET-VEC-0001
+    - WET-VEC-0002
+    primary_source: '[1997] 3 S.C.R. 1010 (cross-ref prairies-metis ledger)'
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Delgamuukw v. British Columbia ([1997] 3 S.C.R. 1010) — Unfinished Title Mandate (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: WET-VEC-0001
+    vector_name: Absence of any treaty cession in the Wet'suwet'en territory (verify title framework)
+    historical_date: 1871-2026
+    year_start: 1871
+    year_end: 2026
+    era: S3_DELGAMUUKW_AND_TITLE
+    category: Unceded Title Anchor
+    significance: CRITICAL
+    stratum: S3_DELGAMUUKW_AND_TITLE
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. Wet'suwet'en territory (~22,000 sq km in northwestern BC) was
+      never ceded by treaty, purchase, or conquest — confirmed outside the 14 Douglas Treaties and Treaty 8.
+    actors_and_roles:
+    - name: Wet'suwet'en Hereditary Chiefs (5 Clans / 13 Houses)
+      category: FIRST_NATION
+      role: Traditional title-holders
+      interest: Defend unceded Yin'tah
+    follow_the_money: Zero purchase/cession payment ever made for timber, rail, mining, or pipeline corridors across
+      Yin'tah.
+    motive_and_quid_pro_quo: Maintain legal presumption of Crown radical title despite Delgamuukw.
+    beneficiaries_and_losers:
+      winners:
+      - BC Crown & resource licensees
+      losers:
+      - Wet'suwet'en Houses
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - WET-0001
+    - WET-0008
+    - WET-0010
+    - WET-0011
+    - WET-0012
+    primary_source: Delgamuukw [1997] 3 S.C.R. 1010 (cross-ref prairies-metis ledger)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Absence of any treaty cession in the Wet'suwet'en territory (verify title framework) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
