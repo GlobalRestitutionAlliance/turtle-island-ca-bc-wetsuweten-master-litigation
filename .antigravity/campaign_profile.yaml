@@ -1,9 +1,9 @@
 slug: turtle-island-ca-bc-wetsuweten-master-litigation
-repo_path: W:/Legal/US_TURTLE_ISLAND_NATIVES/turtle-island-ca-bc-wetsuweten-master-litigation
+repo_path: .
 offender_iso2: CA
 offending_nation: Canada (Crown in Right of Canada) & Crown in Right of British Columbia
 affected_people: Wet'suwet'en Nation (5 Clans, 13 Houses, Hereditary Chiefs / Yin'tah)
-sister_primary_repo: turtle-island-ca-nunavut-inuit-master-litigation
+sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
 - turtle-island-ca-bc-first-nations-master-litigation
 modern_anchor_label: Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)

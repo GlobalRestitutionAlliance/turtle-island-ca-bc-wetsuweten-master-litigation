@@ -1,0 +1,58 @@
+vector_index:
+  campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S4_SETTLEMENT_AND_GTP_RAIL
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: WET-0012
+    vector_name: Grand Trunk Pacific Railway (1914) & Bulkley Valley Settler Pre-emptions
+    historical_date: 1858-1914
+    year_start: 1858
+    year_end: 1914
+    era: S4_SETTLEMENT_AND_GTP_RAIL
+    category: Rail & Land Survey
+    significance: HIGH
+    stratum: S4_SETTLEMENT_AND_GTP_RAIL
+    sector: CA_Strata
+    description: Surveying and construction of Grand Trunk Pacific Railway (now CN northern main line) across the
+      Bulkley Valley drove settler pre-emptions and reserve confinement without Wet'suwet'en treaty.
+    actors_and_roles:
+    - name: Grand Trunk Pacific Railway / Province of BC
+      category: CORPORATION
+      role: Rail builder & land grantor
+      interest: Prince Rupert tidewater rail
+    follow_the_money: Free land grants along rail corridor converted ancestral village sites into townsites (Smithers,
+      Houston, Burns Lake).
+    motive_and_quid_pro_quo: Connect Prairies to Prince Rupert port.
+    beneficiaries_and_losers:
+      winners:
+      - Rail bondholders & settlers
+      losers:
+      - Wet'suwet'en clans
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - WET-0008
+    - WET-0009
+    - WET-0013
+    - WET-VEC-0001
+    primary_source: BC Land Registry & GTP archival leads (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Grand Trunk Pacific Railway (1914) & Bulkley Valley Settler Pre-emptions (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

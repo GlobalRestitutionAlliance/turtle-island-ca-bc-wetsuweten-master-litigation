@@ -1,0 +1,65 @@
+vector_index:
+  campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_CGL_AND_RCMP_ENFORCEMENT
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: WET-0010
+    vector_name: Coastal GasLink Pipeline, RCMP C-IRG Enforcement, 2020 MOU & 2026 Equity/Phase 2
+    historical_date: 2018-2026
+    year_start: 2018
+    year_end: 2026
+    era: S2_CGL_AND_RCMP_ENFORCEMENT
+    category: Pipeline Conflict & Equity Split
+    significance: CRITICAL
+    stratum: S2_CGL_AND_RCMP_ENFORCEMENT
+    sector: CA_Strata
+    description: TC Energy's 670 km Coastal GasLink crossed Morice River / Wedzin Kwa (Gidimt'en & Unist'ot'en territory)
+      against hereditary directives, triggering BCSC injunctions, RCMP C-IRG raids (2019-2021), 2020 Wet'suwet'en-Canada-BC
+      MOU, criminal-contempt rulings, and 2026 CGL Phase 2 / 17-FN equity closing ($168M federal loan guarantee).
+    actors_and_roles:
+    - name: TC Energy / LNG Canada / KKR / AIMCo
+      category: CORPORATION
+      role: Pipeline/LNG owners & financiers
+      interest: Secure Kitimat gas export
+    - name: RCMP C-IRG (Critical Infrastructure Response Group)
+      category: MILITARY_POLICE
+      role: Tactical enforcement unit
+      interest: Clear blockades per court injunction
+    follow_the_money: Public policing costs (tens of millions — verify ATI totals) + $168M federal loan guarantee
+      underwriting private LNG export corridor.
+    motive_and_quid_pro_quo: Substitute selective Indian Act band-council agreements for hereditary House consent.
+    beneficiaries_and_losers:
+      winners:
+      - LNG Canada foreign partners
+      - TC Energy
+      - Private equity sponsors
+      losers:
+      - Wet'suwet'en land defenders & Wedzin Kwa watershed
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - WET-0001
+    - WET-0011
+    - WET-VEC-0001
+    - WET-VEC-0002
+    primary_source: TC Energy, UBCIC, BCAFN, FNS CC39 briefs (local vault); BCSC injunctions
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Coastal GasLink Pipeline, RCMP C-IRG Enforcement, 2020 MOU & 2026 Equity/Phase 2 (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_TC_ENERGY;BRIEF_UBCIC;BRIEF_BCAFN;BRIEF_FNS
+    sha256_hash: fc2bab53e502a928dce9284750ef16f1a52477a436fbff0ac12f7d8d7bebfe67
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

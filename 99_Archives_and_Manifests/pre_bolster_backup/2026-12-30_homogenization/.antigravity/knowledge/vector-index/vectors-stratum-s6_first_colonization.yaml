@@ -1,0 +1,56 @@
+vector_index:
+  campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S6_FIRST_COLONIZATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: WET-0013
+    vector_name: 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine Lake)
+    historical_date: 1793-1826
+    year_start: 1793
+    year_end: 1826
+    era: S6_FIRST_COLONIZATION
+    category: Earliest European Colonization (Wet'suwet'en)
+    significance: CRITICAL
+    stratum: S6_FIRST_COLONIZATION
+    sector: CA_Strata
+    description: Alexander Mackenzie's 1793 overland voyage crossed adjacent Dakelh/Nuxalk routes followed by NWC/HBC
+      Fort Kilmaurs (1822, Babine Lake) establishing the first British corporate fur-trade stronghold directly bordering
+      Wet'suwet'en territory.
+    actors_and_roles:
+    - name: North West Company / Hudson's Bay Company
+      category: CORPORATION
+      role: Fur-trade entrants
+      interest: Pacific overland fur monopoly
+    follow_the_money: Converted New Caledonia trade routes into London corporate profit hubs.
+    motive_and_quid_pro_quo: Beat Russian & US maritime traders to interior BC furs.
+    beneficiaries_and_losers:
+      winners:
+      - NWC/HBC shareholders
+      losers:
+      - Wet'suwet'en & Babine nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & CGL Phase 2 / TC Energy Equity Deals (2026)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - WET-0009
+    - WET-0012
+    primary_source: HBC Archives (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1793 Alexander Mackenzie & 1822 HBC Fort Kilmaurs (Babine Lake) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
