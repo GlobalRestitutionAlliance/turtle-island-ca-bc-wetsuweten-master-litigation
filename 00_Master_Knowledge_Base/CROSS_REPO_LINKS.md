@@ -10,7 +10,7 @@ standalone validation never reads another repository.
 | :--- | :--- | :--- | :--- |
 | Template baseline (quality bar) | `latam-us-cu-cuba-master-litigation` | `hist` | Cuba Baseline exemplar; vendored standard. |
 | Neighbouring campaign | `turtle-island-ca-nu-nunavut-inuit-master-litigation` | `hist` | Inuit of Nunavut campaign; distinct nation. |
-| Neighbouring campaign | `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` | `hist` | Métis (Prairies) campaign; distinct nation. |
+| Neighbouring campaign | `turtle-island-ca-mb-prairies-metis-master-litigation` | `hist` | Métis (Prairies) campaign; distinct nation. |
 
 ## Scope boundary
 
