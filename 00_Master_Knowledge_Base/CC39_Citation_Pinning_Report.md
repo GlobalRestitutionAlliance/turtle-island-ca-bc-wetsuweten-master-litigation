@@ -1,6 +1,6 @@
 # Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-bc-wetsuweten-master-litigation`
 
-**Generated:** 2027-01-02T08:17:25Z | **Bound Briefs in Repo Ledger:** **24** | **Draft Citations Pinned (Local SHA-256 + Page):** **6** | **Vault-Only Unbound Leads:** **6**
+**Generated:** 2027-01-02T08:59:45Z | **Bound Briefs in Repo Ledger:** **24** | **Draft Citations Pinned (Local SHA-256 + Page):** **6** | **Vault-Only Unbound Leads:** **6**
 > *Mechanical page-span pinning from `cc39_corpus_fts5.sqlite` (`PUBLIC_CAPTURE_UNAUTHENTICATED`). Zero legal verification claimed — Phase H qualified counsel must review original PDFs.*
 
 ## Pinned Draft Citations (Repo `Immutable_Ledger` + Exact Page)
