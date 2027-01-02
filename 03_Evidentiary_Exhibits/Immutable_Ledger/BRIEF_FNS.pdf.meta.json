@@ -11,5 +11,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:35.896484+00:00",
   "custodian": "GRA automated local harvest (pending human/counsel review)",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_FNS.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_FNS.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fd1cf2d77fc219f38ede1ece02573f1000695e0496a2ca0e0cc4c37feee0659a",
+  "cas_rel": "objects/fd/1c/fd1cf2d77fc219f38ede1ece02573f1000695e0496a2ca0e0cc4c37feee0659a.pdf",
+  "cas_bytes": 308727,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

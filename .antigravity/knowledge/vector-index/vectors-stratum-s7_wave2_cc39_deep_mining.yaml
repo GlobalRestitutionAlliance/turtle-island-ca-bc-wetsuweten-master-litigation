@@ -1,0 +1,49 @@
+vector_index:
+  campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S7_WAVE2_CC39_DEEP_MINING
+  total_vectors: 1
+  last_updated: '2027-01-02T07:11:49Z'
+  vectors:
+  - vector_id: WET-s7w2-0001
+    vector_name: 'Wave2 CC39 Deep Mining — Ports Shipping Marine (bc-wetsuweten): BRIEF_VFPA_PORT'
+    historical_date: 2025-2026
+    year_start: 2025
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Brief-Cluster Vector
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: CA_Strata
+    description: Grounded in cc39_corpus_fts5.sqlite row(s) BRIEF_VFPA_PORT p.1 (sha256:ce43a3c9c900…); unauthenticated public capture of the 45th Parl. CC39 committee record.
+    actors_and_roles:
+    - name: Vfpa Port (CC39 brief filer)
+      category: CC39_BRIEF_FILER
+      role: Submitted brief to the 45th Parl. CC39 committee
+      interest: Not established on current corpus
+    follow_the_money: No monetary flows are quantified in corpus row(s) BRIEF_VFPA_PORT p.1; funding-path analysis pending primary-source capture.
+    motive_and_quid_pro_quo: Motives/incentives are not established on the current corpus; see cited passages in BRIEF_VFPA_PORT.
+    beneficiaries_and_losers:
+      winners: []
+      losers: []
+      successors: []
+    timeline_links:
+      antecedents:
+      - WET-0001
+      aftermath:
+      - Bill C-39 implementation & judicial-review record (pending primary-source capture)
+      modern_successors: []
+    linked_vectors:
+    - WET-0001
+    primary_source: 'https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329526/br-external/VancouverFraserPortAuthority-e.pdf (ourcommons.ca CC39 brief; local vault: cc39_corpus_fts5.sqlite)'
+    corroborating_sources: cc39_corpus_fts5.sqlite (306 briefs; briefs/citations/pages_fts)
+    source_families:
+    - parliamentary_committee_record
+    citation: Building Canada Strong Act (Bill C-39, S.C. 2026, c. 36) — BRIEF_VFPA_PORT p.1
+    evidence_hook: 'Corpus-grounded lead (not verified, not adjudicated): ports shipping marine signal in BRIEF_VFPA_PORT p.1.'
+    source_artifact_id: BRIEF_VFPA_PORT
+    sha256_hash: ce43a3c9c9002c7a342fb925008b68b39ac364a9682b07ef45029d5c51b3b3ea
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: true

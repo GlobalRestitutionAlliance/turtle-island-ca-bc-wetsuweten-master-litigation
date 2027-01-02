@@ -1,0 +1,9 @@
+schema_version: '1.0'
+campaign: turtle-island-ca-bc-wetsuweten-master-litigation
+total_bridges: 1
+cross_repo_bridges:
+- target_slug: turtle-island-ca-bc-first-nations-master-litigation
+  exists_on_disk: true
+  registered_in_repos_json: true
+  shared_modern_anchor: Bill C-39 (S.C. 2026, c. 36)
+  bridge_type: sister_campaign_continuum

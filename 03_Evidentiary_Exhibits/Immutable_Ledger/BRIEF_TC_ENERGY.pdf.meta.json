@@ -11,5 +11,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:40.625006+00:00",
   "custodian": "GRA automated local harvest (pending human/counsel review)",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_TC_ENERGY.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_TC_ENERGY.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fc2bab53e502a928dce9284750ef16f1a52477a436fbff0ac12f7d8d7bebfe67",
+  "cas_rel": "objects/fc/2b/fc2bab53e502a928dce9284750ef16f1a52477a436fbff0ac12f7d8d7bebfe67.pdf",
+  "cas_bytes": 496908,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }
